@@ -62,3 +62,4 @@ Set a dedicated save-state directory inside the portable folder on day one. It k
 Zsnes Win Portable is an unofficial portable repackaging of the ZSNES emulator; ZSNES and SNES are referenced for identification only. ROMs are not included and must be sourced legally by the user. Behavior can differ between builds, so verify against the version you hold.
 
 <!-- m:204a58d56a -->
+
